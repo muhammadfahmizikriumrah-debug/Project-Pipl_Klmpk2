@@ -1,0 +1,14 @@
+-- Migration: Create Kurir Table
+-- Table: kurir
+
+CREATE TABLE IF NOT EXISTS kurir (
+    id_kurir INT AUTO_INCREMENT PRIMARY KEY,
+    nama_kurir VARCHAR(255) NOT NULL,
+    no_hp VARCHAR(20) NOT NULL,
+    wilayah VARCHAR(255),
+    username VARCHAR(100) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    deleted_at TIMESTAMP NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
